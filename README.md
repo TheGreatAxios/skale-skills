@@ -1,72 +1,71 @@
-# SKALE Skills MCP Server
+# SKALE Skills
 
-A minimal remote MCP server that exposes SKALE developer skills from local markdown files as MCP tools for LLM agents.
+Collection of installable Agent Skills for SKALE Network workflows.
 
-## Quick Start
+## Install
 
-```bash
-bun install
-bun run server/index.ts
-```
-
-Server endpoint: `http://localhost:3001/sse`
-
-## MCP Client Config
-
-Claude Code:
+List skills available in this repo:
 
 ```bash
-claude mcp add --transport sse skale-network http://localhost:3001/sse
+npx -y skills add skalenetwork/skale-skills --list
 ```
 
-Claude Desktop (`claude_desktop_config.json`):
+Install one skill:
 
-```json
-{
-  "mcpServers": {
-    "skale-network": {
-      "url": "http://localhost:3001/sse"
-    }
-  }
-}
+```bash
+npx -y skills add skalenetwork/skale-skills --skill skale-chains-skill
 ```
 
-Cursor (`.cursor/mcp.json`):
+Install all skills from this repo:
 
-```json
-{
-  "mcpServers": {
-    "skale-network": {
-      "url": "http://localhost:3001/sse"
-    }
-  }
-}
+```bash
+npx -y skills add skalenetwork/skale-skills --skill '*' --agent '*' -y
 ```
 
-## Tools
+## Available Skills
 
-- `list_skills`: list all skill names and descriptions
-- `get_skill`: return full markdown body for one skill by `name`
-- `search_skills`: keyword search by `query`
+* `skale-chains-skill`: SKALE chain directory across SKALE Mainnet, SKALE Testnet, SKALE on Base, and SKALE on Base Testnet.
+  Returns chain names, aliases, chain IDs, endpoints, portal links, and explorer links.
 
-## Add a New Skill
+## Repository Structure
 
-1. Create a new `skills/<name>.md` file.
-2. Include frontmatter:
+Installable skills should live under `skills/`:
 
-```markdown
+```text
+skills/
+  <skill-name>/
+    SKILL.md
+    references/   (optional)
+    scripts/      (optional)
+    assets/       (optional)
+    agents/       (optional)
+```
+
+## Creating a New Skill
+
+1. Create a folder: `skills/<skill-name>/`
+2. Add `SKILL.md` with YAML frontmatter:
+
+```yaml
 ---
-title: Human readable title
-description: One-line summary
-tags: [keyword1, keyword2]
+name: <skill-name>
+description: <what the skill does and when to use it>
 ---
 ```
 
-3. Restart the server.
+3. Add optional resource folders only if needed:
 
-## Deployment (Docker)
+* `references/` for source data/docs
+* `scripts/` for executable helpers
+* `assets/` for templates/static files
+* `agents/` for UI metadata
 
-```bash
-docker build -t skale-skills-mcp .
-docker run --rm -p 3001:3001 skale-skills-mcp
-```
+## Data Source Notes
+
+`skale-chains-skill` data is stored in:
+
+* `skills/skale-chains-skill/references/chains.json`
+
+Primary source:
+
+* <https://docs.skale.space/developers/integrate-skale/connect-to-skale>
