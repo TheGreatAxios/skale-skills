@@ -13,7 +13,10 @@ npx -y skills add skalenetwork/skale-skills --list
 Install one skill:
 
 ```bash
-npx -y skills add skalenetwork/skale-skills --skill skale-chains-skill
+npx -y skills add skalenetwork/skale-skills --skill skale
+npx -y skills add skalenetwork/skale-skills --skill get-sfuel
+npx -y skills add skalenetwork/skale-skills --skill bite-development
+npx -y skills add skalenetwork/skale-skills --skill skale-cli
 ```
 
 Install all skills from this repo:
@@ -24,48 +27,35 @@ npx -y skills add skalenetwork/skale-skills --skill '*' --agent '*' -y
 
 ## Available Skills
 
-* `skale-chains-skill`: SKALE chain directory across SKALE Mainnet, SKALE Testnet, SKALE on Base, and SKALE on Base Testnet.
-  Returns chain names, aliases, chain IDs, endpoints, portal links, and explorer links.
+- `skale`: detailed SKALE development skill with nested `rules/`, `references/`, and `examples` organization.
+- `get-sfuel`: sFUEL mining/top-up skill with strict validation, runbook references, and command examples.
+- `bite-development`: BITE protocol skill with phase guardrails, protocol references, and implementation examples.
+- `skale-cli`: command-first SKALE CLI skill with validation rules, command matrix reference, and operation flows.
 
 ## Repository Structure
 
-Installable skills should live under `skills/`:
+Installable skills live under `skills/` and follow the same nested model:
 
 ```text
 skills/
-  <skill-name>/
-    SKILL.md
-    references/   (optional)
-    scripts/      (optional)
-    assets/       (optional)
-    agents/       (optional)
+  <skill>/
+    SKILL.md        # dynamic discovery + linking root
+    rules/          # must-follow constraints
+    references/     # conceptual and lookup docs
+    examples/       # concrete patterns and commands
+    scripts/        # optional executable helpers
+    agents/         # UI metadata
 ```
-
-## Creating a New Skill
-
-1. Create a folder: `skills/<skill-name>/`
-2. Add `SKILL.md` with YAML frontmatter:
-
-```yaml
----
-name: <skill-name>
-description: <what the skill does and when to use it>
----
-```
-
-3. Add optional resource folders only if needed:
-
-* `references/` for source data/docs
-* `scripts/` for executable helpers
-* `assets/` for templates/static files
-* `agents/` for UI metadata
 
 ## Data Source Notes
 
-`skale-chains-skill` data is stored in:
+- SKALE chain directory data: `skills/skale/references/chains.json`
+  - source: <https://docs.skale.space/developers/integrate-skale/connect-to-skale>
+- SKALE CLI command behavior reference: `~/projects/skale-cli/src`
 
-* `skills/skale-chains-skill/references/chains.json`
+## Migration Notes
 
-Primary source:
+Latest structure update:
 
-* <https://docs.skale.space/developers/integrate-skale/connect-to-skale>
+- All skills now use nested `rules/`, `references/`, `examples/` with dynamic discovery in root `SKILL.md`.
+- sFUEL operational workflow remains separate in `get-sfuel`.

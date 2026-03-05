@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get sFUEL"
+  short_description: "Mine and troubleshoot sFUEL top-ups"
+  default_prompt: "Get sFUEL for this SKALE address"
