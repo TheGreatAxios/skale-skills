@@ -52,7 +52,7 @@ export const skaleChain = defineChain({
     },
     rpcUrls: {
         default: {
-            http: ["https://base-sepolia-testnet.skalenodes.com/v1/base"]
+            http: ["https://base-sepolia-testnet.skalenodes.com/v1/jubilant-horrible-ancha"]
         }
     }
 });

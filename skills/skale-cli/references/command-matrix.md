@@ -44,7 +44,8 @@ skale read <contract> <method> [params...] --network <network>
 ```
 
 Validation and behavior:
-- Require exactly one target selector: `--chain` or `--network`.
+- Require a target selector: `--chain` or `--network`.
+- Current source validates that at least one target is present. If both are supplied, the implementation currently follows the `--chain` path.
 - Reject unsupported contract per target.
 - Reject unknown method on selected contract.
 - Parameter coercion:

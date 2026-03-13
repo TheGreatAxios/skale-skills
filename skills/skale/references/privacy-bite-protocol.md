@@ -87,7 +87,7 @@ User Transaction
 |-------|---------|----------------|
 | SKALE Base Sepolia | ✅ | ❌ |
 | SKALE Base | ✅ | ❌ |
-| BITE V2 Sandbox 2 | ✅ | ✅ |
+| BITE sandbox environment | Public docs do not list it in the Phase I quick-start table | Public CTX docs use it |
 
 ## References
 

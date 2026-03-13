@@ -13,22 +13,22 @@ Use low-freedom, command-first runbooks.
 - `references/`: authoritative command/target/contract matrix.
 - `examples/`: concrete command invocation patterns.
 
-## Dynamic Discovery Flow
+## Workflow
 
 1. Read `rules/target-and-validation.md` first.
 2. Load `references/command-matrix.md` for exact command and support matrix.
 3. Use `examples/common-command-flows.md` for user-facing command templates.
 4. If request is ecosystem-level design instead of CLI operation, route to `skale` skill.
 
-## Rules Index
+## Rules (Must Follow)
 
 - `rules/target-and-validation.md`
 - `rules/error-handling.md`
 
-## References Index
+## References (Concepts + Lookup)
 
 - `references/command-matrix.md`
 
-## Examples Index
+## Examples (Concrete Patterns)
 
 - `examples/common-command-flows.md`

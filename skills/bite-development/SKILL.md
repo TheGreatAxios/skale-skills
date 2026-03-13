@@ -13,30 +13,30 @@ Use this skill for BITE protocol mechanics and implementation details.
 - `references/`: detailed protocol docs and API usage.
 - `examples/`: concrete implementation patterns and starter snippets.
 
-## Dynamic Discovery Flow
+## Workflow
 
 1. Classify request as `phase-1`, `phase-2-ctx`, `sdk`, or `solidity`.
 2. Read `rules/phase-and-chain-guardrails.md` first.
 3. Load the smallest matching reference file:
-- `references/phase-1-encrypted-transactions.md`
-- `references/phase-2-ctx.md`
-- `references/sdk-usage.md`
-- `references/solidity-helpers.md`
+   - `references/phase-1-encrypted-transactions.md`
+   - `references/phase-2-ctx.md`
+   - `references/sdk-usage.md`
+   - `references/solidity-helpers.md`
 4. Pull concrete snippets from `examples/implementation-patterns.md`.
 5. For non-BITE SKALE architecture questions, route to `skale` skill.
 
-## Rules Index
+## Rules (Must Follow)
 
 - `rules/phase-and-chain-guardrails.md`
 - `rules/ctx-compiler-and-gas.md`
 
-## References Index
+## References (Concepts + Lookup)
 
 - `references/phase-1-encrypted-transactions.md`
 - `references/phase-2-ctx.md`
 - `references/sdk-usage.md`
 - `references/solidity-helpers.md`
 
-## Examples Index
+## Examples (Concrete Patterns)
 
 - `examples/implementation-patterns.md`

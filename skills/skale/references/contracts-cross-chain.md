@@ -82,6 +82,6 @@ contract CrossChainTest is Test {
 
 ## References
 
-- [SKALE Message Proxy Documentation](https://docs.skale.network/cross-chain/messaging)
-- [SKALE Cross-Chain Architecture](https://docs.skale.network/cross-chain/overview)
+- [SKALE Message Proxy Documentation](https://docs.skale.space/developers/skale-bridge/messaging-layer/message-proxy)
+- [SKALE Cross-Chain Architecture](https://docs.skale.space/developers/skale-bridge/overview)
 - [MessageProxyForMainnet.sol](https://github.com/skalenetwork/skale-solidity)

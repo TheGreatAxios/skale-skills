@@ -6,7 +6,6 @@
 |-------|----------|-----------------|
 | SKALE Base Sepolia | 324705682 | ✅ |
 | SKALE Base | 1187947933 | ✅ |
-| BITE V2 Sandbox 2 | 1036987955 | ✅ |
 
 ## Key Constants
 
@@ -191,7 +190,7 @@ User Transaction
 - [ ] Handle committee rotation for time-sensitive txs
 - [ ] Cache committee info for batch operations
 - [ ] Use `getDecryptedTransactionData` to retrieve decrypted data
-- [ ] Test on testnet/sandbox first
+- [ ] Test on SKALE Base Sepolia first
 
 ## Use Cases
 

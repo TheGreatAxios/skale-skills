@@ -1,49 +1,34 @@
-# sFUEL Mining
+# sFUEL Top-Up
 
-Use this workflow when a user asks to mine or top up sFUEL for an address on a SKALE chain.
+Use this workflow when a user asks how to get or top up sFUEL for an address on a SKALE chain.
 
 ## Inputs
 
-- `chain`: supported chain key expected by script/runtime.
 - `address`: EVM address (`0x` + 40 hex chars).
+- `chain`: target SKALE chain or environment.
 
 ## Preconditions
 
-- Python 3.11+ is available.
-- Required package is installed (`skale.py`, see project dependency policy).
-- Required RPC and auth environment variables are configured.
+- A supported SKALE chain or hub is identified.
+- The user has wallet access for the destination address.
 
 ## Runbook
 
 1. Validate address format.
-2. Validate chain key.
-3. Run:
-
-```bash
-python3 scripts/mine_sfuel.py --chain <chain> --address <address>
-```
-
-4. Parse JSON output.
-5. On success, report `tx_hash`, `amount`, and any balance details returned.
-6. On failure, return script error and likely remediation:
-- missing env vars
-- RPC connectivity issues
-- rate limits
+2. Check whether the target chain is supported by a public faucet such as sFUEL Station.
+3. Direct the user to the appropriate faucet or documented distribution flow.
+4. If the chain is not publicly supported, say that clearly and point to chain-operator distribution or SKALE support channels.
+5. On failure, return the exact site or wallet error and likely remediation:
 - unsupported chain
+- wallet/network mismatch
+- faucet rate limits
+- temporary faucet outage
 
 ## Output Contract
 
-Expected JSON fields:
-
-- `ok` (boolean)
-- `chain` (string)
-- `address` (string)
-- `tx_hash` (string, optional)
-- `amount` (string, optional)
-- `message` (string)
-- `error` (string, only when `ok=false`)
+Do not claim a local automation script exists. Give the user the faucet or distribution steps that match the chain they named, and clearly state when a chain is not publicly supported.
 
 ## Security
 
 - Never print private keys or seed phrases.
-- Prefer dedicated low-value keys for operational scripts.
+- Prefer direct faucet flows over ad hoc key-sharing or operator-managed secrets.

@@ -1,27 +1,18 @@
 # Common Operations
 
-## Mine / Top Up sFUEL
+## Top Up sFUEL
 
-```bash
-python3 scripts/mine_sfuel.py --chain <chain> --address <address>
-```
+Point users to the public faucet or distribution flow that matches their target chain.
 
 ## Success Reporting Pattern
 
-Report these fields when present:
-
-- `ok`
-- `chain`
-- `address`
-- `tx_hash`
-- `amount`
-- `message`
+Report the exact faucet result or wallet-side confirmation. Do not assume a local tool output schema.
 
 ## Failure Reporting Pattern
 
-Return exact `error` and include likely remediation:
+Return the exact error text and include likely remediation:
 
-- missing env vars
-- RPC connectivity issues
-- rate limiting
 - unsupported chain
+- wallet/network mismatch
+- rate limiting
+- faucet outage

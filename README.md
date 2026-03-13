@@ -28,7 +28,7 @@ npx -y skills add skalenetwork/skale-skills --skill '*' --agent '*' -y
 ## Available Skills
 
 - `skale`: detailed SKALE development skill with nested `rules/`, `references/`, and `examples` organization.
-- `get-sfuel`: sFUEL mining/top-up skill with strict validation, runbook references, and command examples.
+- `get-sfuel`: sFUEL top-up/faucet guidance skill with validation rules, runbook references, and reporting patterns.
 - `bite-development`: BITE protocol skill with phase guardrails, protocol references, and implementation examples.
 - `skale-cli`: command-first SKALE CLI skill with validation rules, command matrix reference, and operation flows.
 
@@ -43,7 +43,6 @@ skills/
     rules/          # must-follow constraints
     references/     # conceptual and lookup docs
     examples/       # concrete patterns and commands
-    scripts/        # optional executable helpers
     agents/         # UI metadata
 ```
 

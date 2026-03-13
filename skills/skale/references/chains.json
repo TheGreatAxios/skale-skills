@@ -7,7 +7,7 @@
       "name": "honorable-steel-rasalhague",
       "short_alias": "calypso",
       "chain_id": 1564830818,
-      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/calypso",
+      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/honorable-steel-rasalhague",
       "portal_url": "https://portal.skale.space/chains/calypso",
       "explorer_url": "https://honorable-steel-rasalhague.explorer.mainnet.skalenodes.com/"
     },
@@ -16,7 +16,7 @@
       "name": "elated-tan-skat",
       "short_alias": "europa",
       "chain_id": 2046399126,
-      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/europa",
+      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/elated-tan-skat",
       "portal_url": "https://portal.skale.space/chains/europa",
       "explorer_url": "https://elated-tan-skat.explorer.mainnet.skalenodes.com"
     },
@@ -25,7 +25,7 @@
       "name": "green-giddy-denebola",
       "short_alias": "nebula",
       "chain_id": 1482601649,
-      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/nebula",
+      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/green-giddy-denebola",
       "portal_url": "https://portal.skale.space/chains/nebula",
       "explorer_url": "https://green-giddy-denebola.explorer.mainnet.skalenodes.com/"
     },
@@ -34,16 +34,16 @@
       "name": "parallel-stormy-spica",
       "short_alias": "titan",
       "chain_id": 1020352220,
-      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/titan",
+      "rpc_endpoint": "https://mainnet.skalenodes.com/v1/parallel-stormy-spica",
       "portal_url": "https://portal.skale.space/chains/titan",
       "explorer_url": "https://parallel-stormy-spica.explorer.mainnet.skalenodes.com/"
     },
     {
       "network": "testnet",
       "name": "giant-half-dual-testnet",
-      "short_alias": "calypso",
+      "short_alias": "calypso-testnet",
       "chain_id": 974399131,
-      "rpc_endpoint": "https://testnet.skalenodes.com/v1/calypso",
+      "rpc_endpoint": "https://testnet.skalenodes.com/v1/giant-half-dual-testnet",
       "portal_url": "https://testnet.portal.skale.space/chains/calypso",
       "explorer_url": "https://giant-half-dual-testnet.explorer.testnet.skalenodes.com/"
     },
@@ -52,16 +52,16 @@
       "name": "juicy-low-small-testnet",
       "short_alias": "europa-testnet",
       "chain_id": 1444673419,
-      "rpc_endpoint": "https://testnet.skalenodes.com/v1/europa",
+      "rpc_endpoint": "https://testnet.skalenodes.com/v1/juicy-low-small-testnet",
       "portal_url": "https://testnet.portal.skale.space/chains/europa",
       "explorer_url": "https://juicy-low-small-testnet.explorer.testnet.skalenodes.com/"
     },
     {
       "network": "testnet",
       "name": "lanky-ill-funny-testnet",
-      "short_alias": "nebula",
+      "short_alias": "nebula-testnet",
       "chain_id": 37084624,
-      "rpc_endpoint": "https://testnet.skalenodes.com/v1/nebula",
+      "rpc_endpoint": "https://testnet.skalenodes.com/v1/lanky-ill-funny-testnet",
       "portal_url": "https://testnet.portal.skale.space/chains/nebula",
       "explorer_url": "https://lanky-ill-funny-testnet.explorer.testnet.skalenodes.com/"
     },
@@ -79,7 +79,7 @@
       "name": "jubilant-horrible-ancha",
       "short_alias": "base-testnet",
       "chain_id": 324705682,
-      "rpc_endpoint": "https://base-sepolia-testnet.skalenodes.com/v1/base-testnet",
+      "rpc_endpoint": "https://base-sepolia-testnet.skalenodes.com/v1/jubilant-horrible-ancha",
       "portal_url": "https://base-sepolia.skalenodes.com/chains/base-testnet",
       "explorer_url": "https://base-sepolia-testnet-explorer.skalenodes.com/"
     }

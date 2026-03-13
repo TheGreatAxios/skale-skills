@@ -51,7 +51,7 @@ import "@skale/network/contracts/KeyStorage.sol";           // Key management
 src = "src"
 out = "out"
 libs = ["lib"]
-solc_version = "0.8.20"
+solc_version = "0.8.24"
 optimizer = true
 optimizer_runs = 200
 

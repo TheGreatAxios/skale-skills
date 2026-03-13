@@ -184,5 +184,5 @@ fi
 
 ## References
 
-- [SKALE Brand Guidelines](https://skale.network/brand)
-- [SKALE Editorial Guide](https://docs.skale.network/contributing/editorial)
+- [SKALE Brand Guidelines](https://skale.space/brand-assets)
+- [SKALE Docs](https://docs.skale.space)

@@ -12,25 +12,7 @@ npx -y skills add skalenetwork/skale-skills --skill <skill-name>
 
 ## Build/Lint/Test Commands
 
-No build system. This is markdown-only with optional Python helper scripts.
-
-### Python Scripts (skills/get-sfuel/scripts/)
-
-```bash
-# Setup
-cd skills/get-sfuel/scripts
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-# Run sFUEL miner
-python mine_sfuel.py
-
-# Lint/format if modifying Python
-pip install ruff
-ruff check .
-ruff format .
-```
+No build system. This is a markdown-only repository.
 
 ## Repository Structure
 
@@ -41,7 +23,6 @@ skills/
     rules/             # Must-follow constraints
     references/        # Conceptual docs and lookup tables
     examples/          # Concrete patterns and commands
-    scripts/           # Optional executable helpers
     agents/            # UI metadata (openai.yaml)
 ```
 

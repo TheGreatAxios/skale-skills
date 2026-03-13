@@ -157,5 +157,5 @@ Bad: "Free transaction" (misleading, still uses gas resources)
 
 ## References
 
-- [SKALE Zero Gas Documentation](https://docs.skale.network/zero-gas)
-- [Understanding SKALE Economics](https://docs.skale.network/economics)
+- [Zero Gas Fees](https://docs.skale.space/concepts/skale-network/gas-fees/zero-gas-fees)
+- [Gasless Transactions](https://docs.skale.space/concepts/skale-network/gas-fees/gasless-transactions)
